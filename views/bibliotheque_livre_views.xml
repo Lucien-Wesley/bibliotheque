@@ -1,0 +1,19 @@
+<odoo>
+    <record id="bibliotheque_livre_view_three" model="ir.ui.view">
+        <field name="name">bibliotheque.livre.tree</field>
+        <field name="model">bibliotheque.livre</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="pub_date"/>
+                <field name="price"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="action_bibliotheque_livre" model="ir.actions.act_window">
+        <field name="name">Bibliotheque livre</field>
+        <field name="res_model">bibliotheque.livre</field>
+        <field name="view_mode">tree</field>
+    </record>
+</odoo>

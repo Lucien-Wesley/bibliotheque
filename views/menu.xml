@@ -1,0 +1,12 @@
+<odoo>
+    <menuitem id="bibliotheque_menu_root"
+                web_icon="bibliotheque,static/description/icon.png"
+    >
+        <menuitem id="bibliotheque_livre_menu"
+                  action="action_bibliotheque_livre"
+                  name="Livre"
+        >
+
+        </menuitem>
+    </menuitem>
+</odoo>
